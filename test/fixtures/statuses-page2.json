@@ -1,0 +1,21 @@
+{
+  "vehicleStatusResponse": {
+    "vehicleStatuses": [
+      {
+        "vin": "YS2EXAMPLE0000002",
+        "triggerType": { "triggerType": "TIMER", "context": "RFMS" },
+        "createdDateTime": "2026-12-01T05:59:00Z",
+        "receivedDateTime": "2026-12-01T05:59:20Z",
+        "hrTotalVehicleDistance": 45000500,
+        "totalElectricMotorHours": 1200.25,
+        "totalElectricEnergyUsed": 98765000,
+        "snapshotData": {
+          "hybridBatteryPackRemainingCharge": 78,
+          "batteryPackChargingStatus": "NOT_CHARGING"
+        }
+      }
+    ]
+  },
+  "moreDataAvailable": false,
+  "requestServerDateTime": "2026-12-01T06:00:00Z"
+}

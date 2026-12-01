@@ -1,0 +1,54 @@
+{
+  "name": "rfms",
+  "version": "0.1.0",
+  "description": "Reader for ACEA rFMS 4.0 truck and bus telematics feeds: vehicles, statuses, positions, paging, normalized readings",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fremby/rfms.git"
+  },
+  "homepage": "https://github.com/fremby/rfms#readme",
+  "bugs": "https://github.com/fremby/rfms/issues",
+  "keywords": [
+    "rfms",
+    "fms-standard",
+    "acea",
+    "telematics",
+    "truck",
+    "bus",
+    "fleet",
+    "fremby"
+  ],
+  "type": "module",
+  "packageManager": "pnpm@10.34.7",
+  "engines": {
+    "node": ">=20"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "rfms": "./bin/rfms.js"
+  },
+  "files": [
+    "dist",
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "prepublishOnly": "pnpm build && pnpm test"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^5.9.0",
+    "vitest": "^5.1.2"
+  }
+}
