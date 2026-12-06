@@ -2,7 +2,7 @@
 
 Fetch the three ACEA rFMS 4.0 resources, `vehicles`, `vehiclestatuses` and
 `vehiclepositions`, following `moreDataAvailableLink` to the end. Builds on
-[`rfms-parser`](https://www.npmjs.com/package/rfms-parser).
+[`rfms-telemetry`](https://www.npmjs.com/package/rfms-telemetry).
 
 ```sh
 pnpm add rfms-fetch
@@ -12,7 +12,7 @@ pnpm add rfms-fetch
 
 ```ts
 import { fetchVehicles, fetchVehicleStatuses, basicAuth } from "rfms-fetch";
-import { readingsFromStatus, positionFrom, vehicleRefs } from "rfms-parser";
+import { readingsFromStatus, positionFrom, vehicleRefs } from "rfms-telemetry";
 
 const apiBase = "https://host.example/rfms"; // up to the resource; some vendors put the version in the path, e.g. /rfms4
 const headers = basicAuth(user, password);

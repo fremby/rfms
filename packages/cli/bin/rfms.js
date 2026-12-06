@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-import { positionFrom, readingsFromStatus, vehicleRefs } from "rfms-parser";
+import { positionFrom, readingsFromStatus, vehicleRefs } from "rfms-telemetry";
 import { basicAuth, bearerAuth, fetchVehiclePositions, fetchVehicles, fetchVehicleStatuses } from "rfms-fetch";
 
 const usage = `rfms - read ACEA rFMS 4.0 feeds as readings

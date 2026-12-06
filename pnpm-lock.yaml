@@ -23,17 +23,17 @@ importers:
       rfms-fetch:
         specifier: workspace:^
         version: link:../fetch
-      rfms-parser:
+      rfms-telemetry:
         specifier: workspace:^
-        version: link:../parser
+        version: link:../telemetry
 
   packages/fetch:
     dependencies:
-      rfms-parser:
+      rfms-telemetry:
         specifier: workspace:^
-        version: link:../parser
+        version: link:../telemetry
 
-  packages/parser: {}
+  packages/telemetry: {}
 
 packages:
 

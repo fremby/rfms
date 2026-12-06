@@ -1,4 +1,4 @@
-# rfms-parser
+# rfms-telemetry
 
 Types and readings for ACEA rFMS 4.0 documents, the remote Fleet Management
 System standard European truck and bus makers publish vehicle data through. No
@@ -6,7 +6,7 @@ network code; give it the JSON a vendor returned and get typed readings and
 positions out.
 
 ```sh
-pnpm add rfms-parser
+pnpm add rfms-telemetry
 ```
 
 ## The standard
@@ -21,8 +21,8 @@ units: metres, hours, millilitres, kilograms, watt hours.
 ## Usage
 
 ```ts
-import { readingsFromStatus, positionFrom, vehicleRefs } from "rfms-parser";
-import type { VehicleStatusResponse, VehicleResponse } from "rfms-parser";
+import { readingsFromStatus, positionFrom, vehicleRefs } from "rfms-telemetry";
+import type { VehicleStatusResponse, VehicleResponse } from "rfms-telemetry";
 
 const refs = vehicleRefs((vehiclesJson as VehicleResponse).vehicleResponse!.vehicles!); // vin -> { make, model, plate, name }
 

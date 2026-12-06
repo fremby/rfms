@@ -17,7 +17,7 @@ the latest status records fill, and the time range. `--header "Name: value"` add
 any other header. `RFMS_TOKEN` in the environment is used as the bearer token
 when no auth flag is given.
 
-Built on [`rfms-parser`](https://www.npmjs.com/package/rfms-parser) and
+Built on [`rfms-telemetry`](https://www.npmjs.com/package/rfms-telemetry) and
 [`rfms-fetch`](https://www.npmjs.com/package/rfms-fetch).
 
 ## Licence

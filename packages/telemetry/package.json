@@ -1,14 +1,14 @@
 {
-  "name": "rfms-parser",
+  "name": "rfms-telemetry",
   "version": "0.1.0",
   "description": "Types and readings for ACEA rFMS 4.0 truck and bus telematics documents: vehicles, statuses, positions",
   "license": "Apache-2.0",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/fremby/rfms.git",
-    "directory": "packages/parser"
+    "directory": "packages/telemetry"
   },
-  "homepage": "https://github.com/fremby/rfms/tree/main/packages/parser#readme",
+  "homepage": "https://github.com/fremby/rfms/tree/main/packages/telemetry#readme",
   "bugs": "https://github.com/fremby/rfms/issues",
   "keywords": [
     "rfms",

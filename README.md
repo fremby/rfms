@@ -6,12 +6,12 @@ TypeScript, ESM, Node 20+, no runtime dependencies.
 
 | Package | Does |
 |---|---|
-| [`rfms-parser`](packages/parser) | Types for the three documents, and readings and positions from status records. No network code. |
+| [`rfms-telemetry`](packages/telemetry) | Types for the three documents, and readings and positions from status records. No network code. |
 | [`rfms-fetch`](packages/fetch) | Fetch `vehicles`, `vehiclestatuses` and `vehiclepositions`, following `moreDataAvailableLink`. |
 | [`rfms-cli`](packages/cli) | `rfms check`, `rfms vehicles`, `rfms statuses`, `rfms positions`. |
 
 ```sh
-pnpm add rfms-parser rfms-fetch
+pnpm add rfms-telemetry rfms-fetch
 npx rfms-cli check https://host.example/rfms --basic user:password
 ```
 
@@ -40,7 +40,7 @@ pnpm install
 pnpm check      # build every package, then run every test
 ```
 
-Publish in order `parser`, `fetch`, `cli`.
+Publish in order `telemetry`, `fetch`, `cli`.
 
 ## Licence
 

@@ -40,6 +40,6 @@
   },
   "dependencies": {
     "rfms-fetch": "workspace:^",
-    "rfms-parser": "workspace:^"
+    "rfms-telemetry": "workspace:^"
   }
 }

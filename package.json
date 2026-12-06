@@ -2,7 +2,7 @@
   "name": "rfms-workspace",
   "private": true,
   "version": "0.0.0",
-  "description": "Readers for ACEA rFMS 4.0 truck and bus telematics feeds: rfms-parser, rfms-fetch, rfms-cli",
+  "description": "Readers for ACEA rFMS 4.0 truck and bus telematics feeds: rfms-telemetry, rfms-fetch, rfms-cli",
   "license": "Apache-2.0",
   "repository": {
     "type": "git",

@@ -5,7 +5,7 @@ import type {
   VehicleResponse,
   VehicleStatus,
   VehicleStatusResponse,
-} from "rfms-parser";
+} from "rfms-telemetry";
 
 export interface FetchOptions {
   /** Extra request headers, e.g. Authorization. */

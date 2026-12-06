@@ -45,6 +45,6 @@
     "prepublishOnly": "pnpm build && pnpm test"
   },
   "dependencies": {
-    "rfms-parser": "workspace:^"
+    "rfms-telemetry": "workspace:^"
   }
 }
