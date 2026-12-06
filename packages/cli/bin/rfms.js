@@ -1,14 +1,6 @@
 #!/usr/bin/env node
-import {
-  basicAuth,
-  bearerAuth,
-  fetchVehiclePositions,
-  fetchVehicles,
-  fetchVehicleStatuses,
-  positionFrom,
-  readingsFromStatus,
-  vehicleRefs,
-} from "../dist/index.js";
+import { positionFrom, readingsFromStatus, vehicleRefs } from "rfms-parser";
+import { basicAuth, bearerAuth, fetchVehiclePositions, fetchVehicles, fetchVehicleStatuses } from "rfms-fetch";
 
 const usage = `rfms - read ACEA rFMS 4.0 feeds as readings
 

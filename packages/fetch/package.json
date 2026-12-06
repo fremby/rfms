@@ -1,0 +1,50 @@
+{
+  "name": "rfms-fetch",
+  "version": "0.1.0",
+  "description": "Fetch ACEA rFMS 4.0 vehicles, statuses and positions, following moreDataAvailable paging",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fremby/rfms.git",
+    "directory": "packages/fetch"
+  },
+  "homepage": "https://github.com/fremby/rfms/tree/main/packages/fetch#readme",
+  "bugs": "https://github.com/fremby/rfms/issues",
+  "keywords": [
+    "rfms",
+    "rfms-4.0",
+    "fms-standard",
+    "acea",
+    "api",
+    "client",
+    "telematics",
+    "truck",
+    "bus",
+    "fleet"
+  ],
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "prepublishOnly": "pnpm build && pnpm test"
+  },
+  "dependencies": {
+    "rfms-parser": "workspace:^"
+  }
+}

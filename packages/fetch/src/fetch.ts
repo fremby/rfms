@@ -5,7 +5,7 @@ import type {
   VehicleResponse,
   VehicleStatus,
   VehicleStatusResponse,
-} from "./types.js";
+} from "rfms-parser";
 
 export interface FetchOptions {
   /** Extra request headers, e.g. Authorization. */

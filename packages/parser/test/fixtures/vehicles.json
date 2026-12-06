@@ -1,0 +1,30 @@
+{
+  "vehicleResponse": {
+    "vehicles": [
+      {
+        "vin": "YS2EXAMPLE0000001",
+        "customerVehicleName": "Truck 1",
+        "registrationNumber": "EX 10001",
+        "brand": "EXAMPLE TRUCKS",
+        "productionDate": { "day": 3, "month": 5, "year": 2024 },
+        "type": "TRUCK",
+        "model": "R 500",
+        "possibleFuelType": ["04"],
+        "emissionLevel": "EURO_VI",
+        "totalFuelTankVolume": 600000,
+        "gearboxType": "AUTOMATIC",
+        "authorizedPaths": ["/vehicles", "/vehiclepositions", "/vehiclestatuses"]
+      },
+      {
+        "vin": "YS2EXAMPLE0000002",
+        "customerVehicleName": "Bus 2",
+        "brand": "EXAMPLE BUSES",
+        "type": "BUS",
+        "model": "E-City",
+        "possibleFuelType": ["1B"],
+        "totalBatteryPackCapacity": 330000
+      }
+    ]
+  },
+  "moreDataAvailable": false
+}

@@ -1,0 +1,39 @@
+{
+  "vehicleStatusResponse": {
+    "vehicleStatuses": [
+      {
+        "vin": "YS2EXAMPLE0000001",
+        "triggerType": { "triggerType": "TIMER", "context": "RFMS" },
+        "createdDateTime": "2026-12-01T05:58:12Z",
+        "receivedDateTime": "2026-12-01T05:58:40Z",
+        "hrTotalVehicleDistance": 182341000,
+        "totalEngineHours": 4321.5,
+        "grossCombinationVehicleWeight": 28500,
+        "engineTotalFuelUsed": 51234700,
+        "snapshotData": {
+          "gnssPosition": { "latitude": 59.9139, "longitude": 10.7522, "heading": "271", "altitude": 12, "speed": 0, "positionDateTime": "2026-12-01T05:58:10Z" },
+          "ignition": "ON",
+          "wheelBasedSpeed": 0,
+          "engineSpeed": 650,
+          "fuelType": "04",
+          "fuelLevel1": 63,
+          "catalystFuelLevel": 41,
+          "ambientAirTemperature": -2.5,
+          "parkingBrakeSwitch": true
+        },
+        "uptimeData": {
+          "tellTaleInfo": [],
+          "serviceDistance": 15230000,
+          "engineCoolantTemperature": 84
+        },
+        "accumulatedData": {
+          "durationWheelbasedSpeedOverZero": 3600,
+          "vehicleSpeedClass": [{ "from": 0, "to": 4, "seconds": 120, "meters": 50 }]
+        }
+      }
+    ]
+  },
+  "moreDataAvailable": true,
+  "moreDataAvailableLink": "/rfms/vehiclestatuses?latestOnly=true&lastVin=YS2EXAMPLE0000001",
+  "requestServerDateTime": "2026-12-01T06:00:00Z"
+}

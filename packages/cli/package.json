@@ -1,0 +1,45 @@
+{
+  "name": "rfms-cli",
+  "version": "0.1.0",
+  "description": "Command line for ACEA rFMS 4.0 feeds: list vehicles, dump statuses and positions as NDJSON, check what a feed contains",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fremby/rfms.git",
+    "directory": "packages/cli"
+  },
+  "homepage": "https://github.com/fremby/rfms/tree/main/packages/cli#readme",
+  "bugs": "https://github.com/fremby/rfms/issues",
+  "keywords": [
+    "rfms",
+    "rfms-4.0",
+    "fms-standard",
+    "acea",
+    "cli",
+    "telematics",
+    "truck",
+    "bus",
+    "fleet"
+  ],
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "rfms": "./bin/rfms.js"
+  },
+  "files": [
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "node --check bin/rfms.js",
+    "test": "node bin/rfms.js --help > /dev/null",
+    "prepublishOnly": "pnpm build && pnpm test"
+  },
+  "dependencies": {
+    "rfms-fetch": "workspace:^",
+    "rfms-parser": "workspace:^"
+  }
+}
